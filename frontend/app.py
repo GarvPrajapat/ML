@@ -1,6 +1,5 @@
 import streamlit as st 
 
-
 st.markdown("## this is home page of Data Science Learning ")
 
 st.title("Models")
