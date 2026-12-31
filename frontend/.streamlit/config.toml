@@ -1,29 +1,27 @@
 [theme]
-# Primary accent color for interactive elements (buttons, sliders, active tabs)
-primaryColor = "#FA1F6C"
-
-# Background color for the main content area
-backgroundColor = "#00002c"
-
-# Background color for sidebar and most interactive widgets
-secondaryBackgroundColor = "#0a0025"
-
-# Color used for almost all text
-textColor = "#ffffff"
-
-# Font family: JetBrains Mono (with monospace fallback)
 font = "'JetBrains Mono', monospace"
-
-# Additional fine-grained JellyFish Theme styling (supported in Streamlit 1.38+)
-linkColor = "#00d9ff"
-codeBackgroundColor = "#0f0021"
-borderColor = "#2a2139"
 showWidgetBorder = true
 baseRadius = "6px"
 buttonRadius = "6px"
 
-# Load JetBrains Mono directly via Google Fonts (supported in Streamlit 1.44+)
-# Remove this section if using an older Streamlit version
 [[theme.fontFaces]]
 family = "JetBrains Mono"
 url = "https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+
+[theme.dark]
+primaryColor = "#FA1F6C"
+backgroundColor = "#00002c"
+secondaryBackgroundColor = "#0a0025"
+textColor = "#ffffff"
+linkColor = "#00d9ff"
+codeBackgroundColor = "#0f0021"
+borderColor = "#2a2139"
+
+[theme.light]
+primaryColor = "#FA1F6C"
+backgroundColor = "#f7f7fb"
+secondaryBackgroundColor = "#ececf4"
+textColor = "#141026"
+linkColor = "#0088cc"
+codeBackgroundColor = "#e8e8f2"
+borderColor = "#d0cde1"
