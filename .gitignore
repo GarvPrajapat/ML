@@ -12,3 +12,4 @@ wheels/
 notebooks
 datasets
 .python-version
+.gitignore
