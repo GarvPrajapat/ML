@@ -35,6 +35,7 @@ if st.button("Predect Health Score"):
         if response and response.status_code == 200:
             value = response.json()['response']
             st.title(f"the Health Score is : {value}")
+            st.balloons()
         else:
             st.error("something went wrong...")
             
